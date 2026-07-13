@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build
+dist/
+build/
+
+# Cache
+.cache/
+**/.cache/
+
+# Logs
+*.log
+
+# Environment
+.env
